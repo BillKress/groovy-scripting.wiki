@@ -16,3 +16,6 @@ This "Wiki" is intended to be a programming blog/tutorial for learning Groovy wi
 * It won't be as deeply intertwined with windows as a .net language (for obvious reasons).
 * It generally requires a few environment variables (often set by the installer).
 * Requires java.
+
+## Status
+Updates will probably be irregular--at least until I learn that people actually use this.  Suggestions are always welcome.
